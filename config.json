@@ -1,0 +1,6 @@
+{
+  "master_volume": 1.0,
+  "muted": false,
+  "blink_mode": "tap",
+  "blink_tap_guard": true
+}
